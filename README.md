@@ -1,16 +1,28 @@
-## Hi there 👋
+<p align="center">
+  <img src="banner.svg" alt="Felipe Menegon, Junior Full Stack Developer" width="100%">
+</p>
 
-<!--
-**FelipeMenegon/FelipeMenegon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Software Engineering student based in São Paulo, Brazil
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://www.linkedin.com/in/femenegon/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:felipemenegonsanches@gmail.com"><img src="https://img.shields.io/badge/felipemenegonsanches%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=white" alt="felipemenegonsanches@gmail.com"></a>
+  <a href="https://github.com/FelipeMenegon?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- I build web applications with C#, .NET and ASP.NET Core on the back end and Angular and TypeScript on the front end, using PostgreSQL and Docker.
+- I study Software Engineering at UNINTER and hold a technical degree in Software Development from ETEC.
+- I work as an IT Technical Assistant at Cia Distribuidora, handling support, help desk, networking and information security.
+- There, together with the IT team, I proposed and built an automation that emails already signed invoices with their attachments and everyone involved in CC. The first version was written in Python and later became a web app with HTML, CSS and JavaScript.
+- I use Claude Code every day to speed up development. I define what needs to be done, then review and test the code.
+- I am looking for Junior Full Stack Developer, .NET, Angular or software development internship roles.
+
+### Projects
+
+- [Kanbular](https://github.com/FelipeMenegon/kanbular) is a full stack Kanban board with drag and drop, projects, attachments, task history and user login, built with Angular, ASP.NET Core Web API, Entity Framework Core and PostgreSQL on Docker.
+- [Dotnet Study](https://github.com/FelipeMenegon/dotnet-study) is where I keep my C# and .NET studies.
+- [Personal Expenses App](https://github.com/FelipeMenegon/App-Despesas-Pessoais-Cod3r) is a personal expenses app built with Flutter and Dart.
