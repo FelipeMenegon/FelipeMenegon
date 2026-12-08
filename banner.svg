@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200">
+  <rect x="0.5" y="0.5" width="879" height="199" rx="12" fill="#161b22" stroke="#30363d"/>
+  <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="48" y="68" font-size="13" font-weight="700" letter-spacing="1.5" fill="#e3b341">JUNIOR FULL STACK DEVELOPER</text>
+    <text x="46" y="120" font-size="48" font-weight="800" fill="#f0f6fc">Felipe Menegon</text>
+    <text x="48" y="154" font-size="19" fill="#9198a1">Web apps with C#, .NET, Angular and PostgreSQL</text>
+  </g>
+</svg>
