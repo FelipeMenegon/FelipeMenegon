@@ -7,6 +7,11 @@
 </p>
 
 <p align="center">
+  <code>C#</code> • <code>.NET</code> • <code>ASP.NET Core</code> • <code>Entity Framework Core</code> • <code>PostgreSQL</code><br>
+  <code>Angular</code> • <code>TypeScript</code> • <code>HTML</code> • <code>CSS</code> • <code>RxJS</code> • <code>Docker</code> • <code>Git</code>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/femenegon/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:felipemenegonsanches@gmail.com"><img src="https://img.shields.io/badge/felipemenegonsanches%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=white" alt="felipemenegonsanches@gmail.com"></a>
   <a href="https://github.com/FelipeMenegon?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
