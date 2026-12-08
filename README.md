@@ -16,9 +16,9 @@
 
 - I build web applications with C#, .NET and ASP.NET Core on the back end and Angular and TypeScript on the front end, using PostgreSQL and Docker.
 - I study Software Engineering at UNINTER and hold a technical degree in Software Development from ETEC.
-- I work as an IT Technical Assistant at Cia Distribuidora, handling support, help desk, networking and information security.
-- There, together with the IT team, I proposed and built an automation that emails already signed invoices with their attachments and everyone involved in CC. The first version was written in Python and later became a web app with HTML, CSS and JavaScript.
-- I use Claude Code every day to speed up development. I define what needs to be done, then review and test the code.
+- I currently work in IT support, handling help desk, networking and information security.
+- At work, together with the IT team, I proposed and built an automation that emails already signed invoices with their attachments and everyone involved in CC. The first version was written in Python and later became a web app with HTML, CSS and JavaScript.
+- I use AI tools like Claude Code every day to speed up development. I define what needs to be done, then review and test the code.
 - I am looking for Junior Full Stack Developer, .NET, Angular or software development internship roles.
 
 ### Projects
